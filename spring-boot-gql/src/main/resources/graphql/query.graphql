@@ -1,7 +1,7 @@
 type Query {
     getUser(userId: ID!): User!
 
-    getProducs: [Product!]!
+    getProducts: [Product!]!
 
     getUserCart(userId: ID!): Cart!
 
